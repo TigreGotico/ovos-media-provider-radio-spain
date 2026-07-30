@@ -4,16 +4,18 @@ OVOS **MediaProvider** plugin for Spanish internet radio. Replaces the
 deprecated OCP search skill
 [`skill-ovos-radio-spain`](https://github.com/TigreGotico/skill-ovos-radio-spain).
 
-Instead of broadcasting `ovos.common_play.query` over the bus and waiting for
-skills to answer, the OCP pipeline loads MediaProvider plugins in-process, gates
-them by routing, and calls `search()` directly. This plugin ships a curated,
-static catalog of Spanish radio stations (`res/radios_es.json`) and exposes each
-matching station as a [`mediavocab.Release`](https://github.com/TigreGotico/mediavocab)
-with `MediaType.RADIO` and `StreamMode.CONTINUOUS`.
+The OCP pipeline loads MediaProvider plugins in-process instead of
+broadcasting `ovos.common_play.query` over the bus and waiting for skills to
+answer. It gates each plugin by routing rules and calls `search()` directly.
+This plugin ships a curated, static catalog of Spanish radio stations
+(`res/radios_es.json`). It exposes each matching station as a
+[`mediavocab.Release`](https://github.com/TigreGotico/mediavocab) with
+`MediaType.RADIO` and `StreamMode.CONTINUOUS`.
 
-The catalog is a fixed list, so `search()` is a local fuzzy filter: each station
-name is scored against `signals.title` with a Damerau-Levenshtein similarity and
-stations above a confidence threshold are returned, best first.
+The catalog is a fixed list, so `search()` runs as a local fuzzy filter. It
+scores each station name against `signals.title` with a Damerau-Levenshtein
+similarity. Stations above a confidence threshold come back, best match
+first.
 
 ## Install
 
@@ -46,3 +48,5 @@ radio_spain = "ovos_media_provider_radio_spain:RadioSpainMediaProvider"
 ## License
 
 Apache-2.0
+</content>
+</invoke>
