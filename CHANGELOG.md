@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.1a3](https://github.com/TigreGotico/ovos-media-provider-radio-spain/tree/0.0.1a3) (2026-12-07)
+
+[Full Changelog](https://github.com/TigreGotico/ovos-media-provider-radio-spain/compare/0.0.1a2...0.0.1a3)
+
+**Merged pull requests:**
+
+- fix: allow ovos-plugin-manager 3 [\#4](https://github.com/TigreGotico/ovos-media-provider-radio-spain/pull/4) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.0.1a2](https://github.com/TigreGotico/ovos-media-provider-radio-spain/tree/0.0.1a2) (2026-08-13)
 
 [Full Changelog](https://github.com/TigreGotico/ovos-media-provider-radio-spain/compare/3c93bca7cd7bde0fd75a4ddf70c2202bc1894d73...0.0.1a2)
