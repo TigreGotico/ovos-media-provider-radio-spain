@@ -83,3 +83,11 @@ def test_search_swallows_errors():
     # force fuzzy_match path to blow up via a non-string name
     prov.stations = [{"stream": "x"}]  # missing "name" -> KeyError caught
     assert prov.search(Signals(medium=MediaType.RADIO, title="x")) == []
+
+
+def test_known_names_are_the_full_names_of_the_catalog():
+    provider = RadioSpainMediaProvider()
+    names = provider.known_names("es-ES")
+    assert "Cadena SER" in names
+    assert len(names) == len(provider.stations)
+    assert names == provider.known_names("pt-PT")
