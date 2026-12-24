@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.1a6](https://github.com/TigreGotico/ovos-media-provider-radio-spain/tree/0.0.1a6) (2026-12-24)
+
+[Full Changelog](https://github.com/TigreGotico/ovos-media-provider-radio-spain/compare/0.0.1a5...0.0.1a6)
+
+**Merged pull requests:**
+
+- ci: run the push workflows only on dev and master [\#11](https://github.com/TigreGotico/ovos-media-provider-radio-spain/pull/11) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.0.1a5](https://github.com/TigreGotico/ovos-media-provider-radio-spain/tree/0.0.1a5) (2026-12-22)
 
 [Full Changelog](https://github.com/TigreGotico/ovos-media-provider-radio-spain/compare/0.0.1a4...0.0.1a5)
