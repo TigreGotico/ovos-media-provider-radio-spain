@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.1a8](https://github.com/TigreGotico/ovos-media-provider-radio-spain/tree/0.0.1a8) (2026-12-25)
+
+[Full Changelog](https://github.com/TigreGotico/ovos-media-provider-radio-spain/compare/0.0.1a7...0.0.1a8)
+
+**Merged pull requests:**
+
+- test: read the one country field [\#13](https://github.com/TigreGotico/ovos-media-provider-radio-spain/pull/13) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.0.1a7](https://github.com/TigreGotico/ovos-media-provider-radio-spain/tree/0.0.1a7) (2026-12-25)
 
 [Full Changelog](https://github.com/TigreGotico/ovos-media-provider-radio-spain/compare/0.0.1a6...0.0.1a7)
