@@ -44,7 +44,7 @@ def test_search_finds_known_station():
     top = results[0]
     assert isinstance(top, Release)
     assert top.work.media_type == MediaType.RADIO
-    assert top.work.broadcaster_country == "ES"
+    assert top.work.country == "ES"
     assert top.stream_mode == StreamMode.CONTINUOUS
     assert top.uri
     assert "cope" in top.work.title.lower()
