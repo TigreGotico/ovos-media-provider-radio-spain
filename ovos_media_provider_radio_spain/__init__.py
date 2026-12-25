@@ -56,7 +56,7 @@ class RadioSpainMediaProvider(MediaProvider):
         """Build a RADIO Release. ``confidence`` is a 0.0-1.0 fraction."""
         work = Work(title=station["name"],
                     media_type=MediaType.RADIO,
-                    broadcaster_country="ES",
+                    country="ES",
                     language="es")
         return Release(work=work,
                        uri=station["stream"],
